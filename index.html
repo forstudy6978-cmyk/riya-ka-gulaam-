@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Riya ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#14110f,#231916,#2d1f1a);
+color:#fff;
+overflow:hidden;
+}
+
+#welcome{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:30px;
+}
+
+.logo{
+font-family:'Dancing Script',cursive;
+font-size:4rem;
+color:#ff9db5;
+margin-bottom:20px;
+}
+
+.subtitle{
+max-width:650px;
+font-size:1.1rem;
+line-height:1.8;
+color:#f6d9c7;
+}
+
+.startBtn{
+margin-top:35px;
+padding:16px 40px;
+border:none;
+border-radius:999px;
+font-size:18px;
+font-weight:600;
+cursor:pointer;
+background:linear-gradient(45deg,#ff8fab,#ffb4a2);
+color:#111;
+box-shadow:0 10px 30px rgba(255,143,171,.3);
+transition:.3s;
+}
+
+.startBtn:hover{
+transform:translateY(-3px);
+}
+
+#slideshow{
+display:none;
+height:100vh;
+padding:15px;
+}
+
+.progress{
+width:100%;
+height:8px;
+background:rgba(255,255,255,.08);
+border-radius:20px;
+overflow:hidden;
+margin-bottom:15px;
+}
+
+.progressFill{
+height:100%;
+width:0%;
+background:linear-gradient(90deg,#ff8fab,#ffb4a2);
+}
+
+.card{
+max-width:900px;
+margin:auto;
+height:75vh;
+background:rgba(255,255,255,.06);
+backdrop-filter:blur(20px);
+border:1px solid rgba(255,255,255,.08);
+border-radius:30px;
+padding:20px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+box-shadow:0 20px 50px rgba(0,0,0,.35);
+}
+
+.slide{
+display:none;
+text-align:center;
+animation:fade .5s ease;
+}
+
+.slide.active{
+display:block;
+}
+
+.slide img{
+width:100%;
+max-height:60vh;
+object-fit:contain;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+
+.note{
+margin-top:20px;
+background:rgba(255,255,255,.05);
+padding:18px;
+border-radius:18px;
+font-size:1.05rem;
+line-height:1.7;
+color:#f7e5d8;
+}
+
+.controls{
+display:flex;
+justify-content:center;
+gap:10px;
+margin-top:20px;
+flex-wrap:wrap;
+}
+
+.controls button{
+padding:12px 22px;
+border:none;
+border-radius:999px;
+cursor:pointer;
+background:#ff8fab;
+color:#111;
+font-weight:600;
+}
+
+.counter{
+text-align:center;
+margin-top:10px;
+color:#cfcfcf;
+}
+
+.final{
+text-align:center;
+padding:20px;
+}
+
+.final h1{
+font-family:'Dancing Script',cursive;
+font-size:3rem;
+color:#ff9db5;
+margin-bottom:20px;
+}
+
+.final p{
+line-height:1.9;
+font-size:1.05rem;
+}
+
+.secretBtn{
+margin-top:20px;
+padding:12px 20px;
+border:none;
+border-radius:999px;
+background:#ffb4a2;
+font-weight:600;
+cursor:pointer;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(15px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.float{
+position:fixed;
+pointer-events:none;
+animation:floatUp 8s linear forwards;
+opacity:.2;
+}
+
+@keyframes floatUp{
+0%{
+transform:translateY(100vh);
+opacity:.2;
+}
+100%{
+transform:translateY(-100px);
+opacity:0;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<audio id="music" loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div id="welcome">
+
+<div class="logo">For Riya ❤️</div>
+
+<div class="subtitle">
+
+⚠️ Before You Continue<br><br>
+
+This website contains:<br>
+
+☕ Too much coffee<br>
+🍫 Too much chocolate<br>
+🚗 One BMW obsessed girl<br>
+❤️ One guy who got attached<br><br>
+
+Proceed carefully.
+
+</div>
+
+<button class="startBtn" onclick="startStory()">
+📖 Open Memory Book
+</button>
+
+</div>
+
+<div id="slideshow">
+
+<div class="progress">
+<div class="progressFill" id="progressFill"></div>
+</div>
+
+<div class="card">
+
+<div class="slide active">
+<img src="photo1.jpg" alt="Memory 1">
+<div class="note">
+Ek random J4J se shuru hua tha sab 😂<br>
+Main promotion kar raha tha.<br>
+Universe matchmaking.
+</div>
+</div>
+
+<div class="slide">
+<img src="photo2.jpg" alt="Memory 2">
+<div class="note">
+Owner role diya tha ❤️<br>
+Terms & Conditions mein ye nahi likha tha ki dil bhi le jaogi.
+</div>
+</div>
+
+<div class="slide">
+<img src="photo3.jpg" alt="Memory 3">
+<div class="note">
+PeakyBlinders server bana tha.<br>
+Par main khud blind ho gaya tha. 😭
+</div>
+</div>
+
+<div class="slide">
+<img src="photo4.jpg" alt="Memory 4">
+<div class="note">
+Pehle Discord kholta tha server check karne.<br>
+Phir Discord kholta tha bas tu online hai ya nahi dekhne.
+</div>
+</div>
+
+<div class="slide">
+<img src="photo5.jpg" alt="Memory 5">
+<div class="note">
+Tu coffee pasand karti hai ☕<br>
+Main tujhe.<br>
+Dono addictions hain.
+</div>
+</div>
+
+<div class="slide">
+<img src="photo6.jpg" alt="Memory 6">
+<div class="note">
+Tu chocolate pasand karti hai 🍫<br>
+Aur main abhi bhi decide nahi kar paya kaun zyada sweet hai.
+</div>
+</div>
+
+<div class="slide">
+<img src="photo7.jpg" alt="Memory 7">
+<div class="note">
+BMW teri dream car hai 🚗<br>
+Aur tu meri dream girl.<br>
+Balance maintained.
+</div>
+</div>
+
+<div class="slide">
+<img src="photo8.jpg" alt="Memory 8">
+<div class="note">
+Main bolta tha:<br>
+"Attached nahi hounga."<br><br>
+History has proved that statement false. 🤡
+</div>
+</div>
+
+<div class="slide">
+<img src="photo9.jpg" alt="Memory 9">
+<div class="note">
+Jab tu naraz hoti thi...<br>
+Main: Sorry.<br>
+Sorry.<br>
+Sorry Premium Plus Ultra.
+</div>
+</div>
+
+<div class="slide">
+<img src="photo10.jpg" alt="Memory 10">
+<div class="note">
+Naam haath pe likha.<br>
+Kuch log tattoo karwate hain.<br>
+Main budget version hu. 😌
+</div>
+</div>
+
+<div class="slide">
+<img src="photo11.jpg" alt="Memory 11">
+<div class="note">
+27 May ❤️<br><br>
+Patch Notes:<br>
++ Girlfriend unlocked<br>
++ Happiness increased<br>
+- Focus decreased
+</div>
+</div>
+
+<div class="slide">
+<img src="photo12.jpg" alt="Memory 12">
+<div class="note">
+Current Status:<br><br>
+Roz tang karta hu.<br>
+Roz pyaar karta hu.<br>
+Aur roz sochta hu itni achi ladki mili kaise. ❤️
+</div>
+</div>
+
+<div class="slide">
+
+<div class="final">
+
+<h1>Achievement Unlocked ❤️</h1>
+
+<p>
+
+RIYA<br><br>
+
+Level: Girlfriend ❤️<br><br>
+
+Special Abilities:<br><br>
+
+☕ Coffee Summoning<br>
+🍫 Chocolate Detection<br>
+🚗 BMW Appreciation<br>
+👑 Argument Winning<br>
+❤️ Making Chirag Smile<br><br>
+
+Reward Claimed:<br>
+Forever Rent Free In My Head
+
+<br><br>
+
+"I would never fall in love again<br>
+until I found her."
+
+<br><br>
+
+— Stephen Sanchez
+
+</p>
+
+<button class="secretBtn" onclick="secretMessage()">
+🎁 Secret Message
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="controls">
+<button onclick="prevSlide()">⬅ Previous</button>
+<button onclick="nextSlide()">Next ➡</button>
+</div>
+
+<div class="counter" id="counter"></div>
+
+</div>
+
+<script>
+
+function startStory(){
+document.getElementById("welcome").style.display="none";
+document.getElementById("slideshow").style.display="block";
+document.getElementById("music").play();
+}
+
+function secretMessage(){
+alert("Itni cute hone ki permission kisne di thi? 😤❤️");
+}
+
+const slides=document.querySelectorAll(".slide");
+let current=0;
+
+function updateSlides(){
+
+slides.forEach(s=>s.classList.remove("active"));
+
+slides[current].classList.add("active");
+
+document.getElementById("counter").innerText=
+(current+1)+" / "+slides.length;
+
+document.getElementById("progressFill").style.width=
+((current+1)/slides.length*100)+"%";
+
+}
+
+function nextSlide(){
+
+current++;
+
+if(current>=slides.length){
+current=0;
+}
+
+updateSlides();
+
+}
+
+function prevSlide(){
+
+current--;
+
+if(current<0){
+current=slides.length-1;
+}
+
+updateSlides();
+
+}
+
+updateSlides();
+
+const icons=["☕","🍫","✨","🤎"];
+
+setInterval(()=>{
+
+const item=document.createElement("div");
+
+item.className="float";
+
+item.innerHTML=
+icons[Math.floor(Math.random()*icons.length)];
+
+item.style.left=Math.random()*100+"vw";
+
+item.style.fontSize=
+(15+Math.random()*18)+"px";
+
+document.body.appendChild(item);
+
+setTimeout(()=>{
+item.remove();
+},8000);
+
+},1200);
+
+</script>
+
+</body>
+</html>
